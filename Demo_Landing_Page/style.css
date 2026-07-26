@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "DM Sans", sans-serif;
+}
+header{
+    background-color: #030712CC;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 60px;
+    position: absolute;
+    width: 100%;
+}
+.logo{
+    width: 200px;
+    height: 40px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+nav ul li{
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #9CA3AF;
+}
+nav ul li a:hover{
+    transition: 300ms;
+    color: #ffffff;
+}
+
+button{
+    height: 40px;
+    width: 150px;
+    border-radius: 25px;
+    border: 1px solid transparent;
+    font-weight: 600;
+}
+
+.goldenBtn{
+    background-color: #A87A2A;
+    color: white;
+
+}
+.goldenBtn:hover{
+    background-color: #856021;
+    transition: 300ms;
+}
+.whiteBtn{
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+
+}
+.blurBtn{
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: white;
+    border: 0.5px solid #9e9e9e;
+}
+.blurBtn:hover{
+    background-color: rgba(255, 255, 255, 0.281);
+    transition: 300ms;
+}
+
+.hero-section{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.644)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1920&h=1080&fit=crop&q=80');
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    color: #ffffff;
+    padding: 0 50px;
+    gap: 30px;
+}
+
+.hero-section p{
+    font-size: 20px;
+}
+.hero-section h1{
+    font-size: 60px;
+}
+
+.hero-section .blurCart{
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: white;
+    border: 1px solid #9e9e9e;
+    height: 40px;
+    width: auto;
+    border-radius: 25px;
+    border: 1px solid transparent;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.cardSection{
+    background-color: #030712;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 40px;
+}
+.cardSection h1{
+    font-size: 45px;
+}
+.cardSection p{
+    font-size: 20spx;
+}
+
+.cardSection .chocoCart{
+    background-color: #5E3F1E4D;
+    color: #EBC183;
+    width: max-content;
+    padding: 8px 15px;
+    border-radius: 25px;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 30px 50px;
+}
+
+.container .card{
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #111827;
+    border: 1px solid #273450;
+    border-radius: 15px;
+}
+.container .card:hover{
+    border: 1px solid #EBC183;
+    transition: 300ms;
+}
+
+.cardSection .card h2{
+    font-size: 25px;
+}
+.cardSection .card p{
+    font-size: 15px;
+}
+.cardSection .card a{
+    text-decoration: none;
+    color: #A87A2A;
+}
+.cardSection .card a:hover{
+    color: #EBC183;
+    transition: 300ms;
+}
+footer{
+    height: 40px;
+    background-color: #273450;
+    color: white;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
